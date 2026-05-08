@@ -1,10 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Movie Finder 🎬</title>
@@ -12,19 +9,13 @@
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
 </head>
-
 <body>
 
     <header>
-
         <h1>🎬 Movie Finder</h1>
-
-        <p>Busca tus películas favoritas</p>
-
+        <p>Busca información de tus películas favoritas</p>
     </header>
 
     <main>
@@ -43,12 +34,19 @@
 
         </div>
 
-        <div id="resultado"></div>
+        <div id="loading" class="loading oculto">
+            Cargando película...
+        </div>
+
+        <div id="resultado" class="resultado"></div>
 
     </main>
+
+    <footer>
+        <p>Proyecto API de películas | Informática II</p>
+    </footer>
 
     <script src="app.js"></script>
 
 </body>
-
 </html>
