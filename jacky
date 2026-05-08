@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Finder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>🎬 Movie Finder</h1>
+
+        <p>Busca tus películas favoritas</p>
+
+    </header>
+
+    <main>
+
+        <div class="buscador">
+
+            <input 
+                type="text"
+                id="buscar"
+                placeholder="Escribe una película..."
+            >
+
+            <button onclick="buscarPelicula()">
+                Buscar
+            </button>
+
+        </div>
+
+        <div id="resultado"></div>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
